@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EduGameApi.AppHost/EduGameApi.AppHost.csproj" />
+  <Project Path="EduGameApi.Server/EduGameApi.Server.csproj" />
+</Solution>
